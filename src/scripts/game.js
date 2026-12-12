@@ -468,3 +468,5 @@ window.addEventListener('load', () => {
 // - game.resourceManager.addGems(100) - Add 100 gems
 // - game.currentStage = 5 - Jump to stage 5
 // - game.storageManager.deleteSave() - Delete save (restart)
+// Expose this legacy game module's API to the other Vite modules.
+Object.assign(globalThis, { Game });
