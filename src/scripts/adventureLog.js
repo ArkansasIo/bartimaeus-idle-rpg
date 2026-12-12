@@ -186,3 +186,5 @@ class AdventureLog {
     this.add('story', `🔄 ${message}`);
   }
 }
+// Expose this legacy game module's API to the other Vite modules.
+Object.assign(globalThis, { AdventureLog });
