@@ -174,3 +174,5 @@ function getStageGemReward(stageLevel) {
     // Stage 10 = 20 gems
     return stageLevel * 2;
 }
+// Expose this legacy game module's API to the other Vite modules.
+Object.assign(globalThis, { Enemy, createEnemiesForStage, getStageGoldReward, getStageGemReward });
