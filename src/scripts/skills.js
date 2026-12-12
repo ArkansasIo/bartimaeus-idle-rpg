@@ -292,3 +292,5 @@ class SkillManager {
     return this.skills.find(s => s.id === skillId) || null;
   }
 }
+// Expose this legacy game module's API to the other Vite modules.
+Object.assign(globalThis, { Skill, SKILLS, SkillManager });
