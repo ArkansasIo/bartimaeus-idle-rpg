@@ -350,3 +350,5 @@ class BattleManager {
     this.isBattleActive = false;
   }
 }
+// Expose this legacy game module's API to the other Vite modules.
+Object.assign(globalThis, { BattleManager });
