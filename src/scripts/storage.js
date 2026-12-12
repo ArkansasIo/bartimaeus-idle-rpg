@@ -152,3 +152,5 @@ function loadStageFromSave(saveState) {
     }
     return 1; // Default to stage 1
 }
+// Expose this legacy game module's API to the other Vite modules.
+Object.assign(globalThis, { StorageManager, createSaveState, loadHeroesFromSave, loadResourcesFromSave, loadStageFromSave });
