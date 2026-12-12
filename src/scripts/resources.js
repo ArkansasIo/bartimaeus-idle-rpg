@@ -208,3 +208,5 @@ class ResourceManager {
         this.lastSaveTime = data.lastSaveTime || Date.now();
     }
 }
+// Expose this legacy game module's API to the other Vite modules.
+Object.assign(globalThis, { ResourceManager });
