@@ -240,3 +240,5 @@ function createStartingHeroes() {
     // Tank: High HP, balanced damage and defense for solo survival
     return new Hero(0, 'Bartimaeus', 'Tank', 500, 30, 25);
 }
+// Expose this legacy game module's API to the other Vite modules.
+Object.assign(globalThis, { Hero, createStartingHeroes });
